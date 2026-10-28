@@ -9,7 +9,6 @@
 <a href="https://khushidev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://linkedin.com/in/khushi-pandey-12a104343/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://leetcode.com/csai_093"><img src="https://img.shields.io/badge/LeetCode-650%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-<a href="mailto:kp8238977@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
