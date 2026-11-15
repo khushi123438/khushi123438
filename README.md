@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=220&section=header&text=Khushi%20Pandey&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20%2F%20ML%20%E2%80%A2%20GenAI%20%E2%80%A2%20Agentic%20AI&descAlignY=60&descSize=20" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+RAG+%26+Multi-Agent+AI+systems+%F0%9F%A4%96;650%2B+LeetCode+problems+solved+%F0%9F%92%AA;CSE+(AI)+Undergrad+%40+PSIT+Kanpur+%F0%9F%8E%93;Turning+ideas+into+intelligent+products+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+RAG+%26+Multi-Agent+AI+systems+%F0%9F%A4%96;700%2B+LeetCode+problems+solved+%F0%9F%92%AA;CSE+(AI)+Undergrad+%40+PSIT+Kanpur+%F0%9F%8E%93;Turning+ideas+into+intelligent+products+%E2%9C%A8" alt="Typing SVG" />
 
 <br/><br/>
 
 <a href="https://khushidev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://linkedin.com/in/khushi-pandey-12a104343/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/csai_093"><img src="https://img.shields.io/badge/LeetCode-650%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+<a href="https://leetcode.com/csai_093"><img src="https://img.shields.io/badge/LeetCode-700%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
 
 </div>
 
