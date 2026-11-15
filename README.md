@@ -172,7 +172,7 @@ Context-aware legal help powered by **NLP, RAG and Qwen 2.5 via Ollama**.
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=khushi123438&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+
 
 </div>
 
