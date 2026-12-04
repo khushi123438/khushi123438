@@ -1,80 +1,79 @@
-import v from "../../assets/v.png";
-import iii from "../../assets/iii.png";
-import vi from "../../assets/vi.png";
-import vii from "../../assets/vii.png";
-import x from "../../assets/x.png";
+
+import krishi from "../../assets/i.png";
+import securex from "../../assets/ii.png";
+import rakshak from "../../assets/iii.png";
+import nexhire from "../../assets/iv.png";
+import nyaysetu from "../../assets/v.png";
 
 const projects = [
   {
-    
-  id: 1,
-  title: "NexHire AI",
-  category: ["Gen AI", "RAG",
-    "Agentic AI"],
+    id: 1,
+    title: "KrishiSarthi",
+    category: ["Full Stack", "AI", "AgriTech"],
 
-  description:
-    "AI-powered interview coach that analyzes resumes, extracts and normalizes skills using NLP, generates adaptive interview questions with LLMs, conducts voice-based interviews, evaluates responses, and builds personalized career roadmaps.",
+    description:
+      "AI-powered agricultural marketplace connecting farmers, buyers, and transporters. Enables crop listings, price negotiation, secure transactions, logistics coordination, and transparent trade through intelligent agriculture solutions.",
 
-  image: v,
+    image: krishi,
 
-  tech: [
-    "React",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "Python",
-    "NLP",
-    "LLMs",
-    "GenAI",
-    "RAG",
-    "Agentic AI",
-    "Speech AI",
-  ],
+    tech: [
+      "React",
+      "Spring Boot",
+      "Java",
+      "PostgreSQL",
+      "JWT",
+      "REST APIs",
+      "Razorpay",
+      "AI/ML",
+    ],
 
-  github: "https://github.com/khushi123438/NexHire-AI",
-
+    github: "https://github.com/khushi123438/KrishiSarthi",
   },
 
   {
     id: 2,
-    title: "NyaySetu",
-    category: ["Full Stack", "AI"],
+    title: "SecureX",
+    category: ["Cybersecurity", "AI", "Full Stack"],
 
     description:
-      "AI-powered legal assistance platform that helps users understand legal information, access resources, and connect with legal support.",
+      "AI-powered digital security platform designed to strengthen online safety through intelligent threat detection, fraud identification, malware analysis, and real-time security monitoring.",
 
-    image: vi,
+    image: securex,
 
     tech: [
       "React",
       "Node.js",
-      "MongoDB",
       "Express.js",
-      "LLMs",
+      "MongoDB",
+      "Python",
+      "Machine Learning",
+      "Cybersecurity",
+      "REST APIs",
     ],
 
-    github: "https://github.com/khushi123438/NyaySetu",
+    github: "https://github.com/khushi123438/SecureX",
   },
 
   {
     id: 3,
     title: "Rakshak AI",
-    category: ["Machine Learning", "Computer Vision", "NLP", "LLMs"],
+    category: ["Machine Learning", "Computer Vision", "GenAI"],
 
     description:
-      "Multimodal AI-based disaster intelligence system that analyzes satellite imagery, environmental data, and emergency reports to predict disaster risks, provide real-time situational awareness, and support intelligent response decisions.",
+      "Multimodal AI-based disaster intelligence system that analyzes satellite imagery, environmental data, and emergency reports to predict disaster risks, provide situational awareness, and support intelligent response decisions.",
 
-    image: vii,
+    image: rakshak,
 
     tech: [
       "React",
-      "Node.js",
       "Python",
+      "FastAPI",
       "Machine Learning",
       "Deep Learning",
       "Computer Vision",
       "NLP",
-      "GenAI",
+      "LLMs",
+      "RAG",
     ],
 
     github: "https://github.com/khushi123438/Rakshak-AI",
@@ -82,46 +81,55 @@ const projects = [
 
   {
     id: 4,
-    title: "PlacementPro AI",
-    category: ["Machine Learning"],
+    title: "NexHire AI",
+    category: ["Gen AI", "RAG", "Agentic AI"],
 
     description:
-      "ML-based placement prediction system that analyzes student academic and skill-related data to estimate placement chances. The model uses machine learning algorithms to identify patterns and provides placement probability along with key contributing factors.",
+      "AI-powered interview coach that analyzes resumes, extracts and normalizes skills using NLP, generates adaptive interview questions with LLMs, conducts voice-based interviews, evaluates responses, and builds personalized career roadmaps.",
 
-    image: iii,
+    image: nexhire,
 
     tech: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
       "Python",
-      "Scikit-Learn",
-      "Machine Learning",
-      "JavaScript",
+      "NLP",
+      "LLMs",
+      "GenAI",
+      "RAG",
+      "Agentic AI",
+      "Speech AI",
     ],
 
-    github: "https://github.com/khushi123438/PlacementPro_AI",
+    github: "https://github.com/khushi123438/NexHire-AI",
   },
 
   {
-  id: 5,
-  title: "CardioGuard AI",
-  category: ["Machine Learning", "Deep Learning", "Transformer"],
+    id: 5,
+    title: "NyaySetu",
+    category: ["Full Stack", "GenAI", "NLP"],
 
-  description:
-    "ML-powered cardiovascular risk assessment system that combines clinical data and ECG signals to predict cardiac risk, analyze heart conditions, and provide explainable insights using multiple AI models.",
+    description:
+      "AI-powered legal assistance platform that helps users understand legal information, access relevant legal resources, and get conversational assistance through an LLM-powered legal chatbot.",
 
-  image: x,
+    image: nyaysetu,
 
-  tech: [
-    "React",
-    "Python",
-    "Flask",
-    "Machine Learning",
-    "Deep Learning",
-    "ECG Analysis",
-    "Transformer"
-  ],
+    tech: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Python",
+      "Flask",
+      "Ollama",
+      "LLMs",
+      "GenAI",
+    ],
 
-  github: "https://github.com/khushi123438/CardioGuard",
-},
+    github: "https://github.com/khushi123438/NyaySetu",
+  },
 ];
 
 export default projects;
