@@ -58,8 +58,8 @@ export default function Hero() {
           </a>
 
           <a
-  href="/Khushi_Pandey_CV.pdf"
-  download="Khushi_Pandey_CV.pdf"
+  href="/KhushiPandey__Resume.pdf"
+  download="KhushiPandey__Resume.pdf"
   className="resume-download"
 >
   <button className="secondary">
